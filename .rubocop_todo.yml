@@ -82,9 +82,34 @@ RSpec/InstanceVariable:
     - 'spec/functional/spreadsheets/spreadsheets_to_ooxml_format_spec.rb'
     - 'spec/functional/spreadsheets/spreadsheets_with_macros_to_ooxml_format_spec.rb'
 
+# Offense count: 18
+RSpec/LeakyLocalVariable:
+  Exclude:
+    - 'spec/functional/documents/documents_to_all_formats_spec.rb'
+    - 'spec/functional/documents/documents_to_odf_format_spec.rb'
+    - 'spec/functional/documents/documents_to_ooxml_format_spec.rb'
+    - 'spec/functional/documents/documents_with_macros_to_ooxml_format_spec.rb'
+    - 'spec/functional/documents/protected_documents_to_all_formats_spec.rb'
+    - 'spec/functional/presentations/presentations_to_all_formats_spec.rb'
+    - 'spec/functional/presentations/presentations_to_odf_format_spec.rb'
+    - 'spec/functional/presentations/presentations_to_ooxml_format_spec.rb'
+    - 'spec/functional/presentations/presentations_with_macros_to_ooxml_format_spec.rb'
+    - 'spec/functional/presentations/protected_presentations_to_all_formats_spec.rb'
+    - 'spec/functional/spreadsheets/protected_spreadsheets_to_all_formats_spec.rb'
+    - 'spec/functional/spreadsheets/spreadsheets_to_all_formats_spec.rb'
+    - 'spec/functional/spreadsheets/spreadsheets_to_odf_format_spec.rb'
+    - 'spec/functional/spreadsheets/spreadsheets_to_ooxml_format_spec.rb'
+    - 'spec/functional/spreadsheets/spreadsheets_with_macros_to_ooxml_format_spec.rb'
+
 # Offense count: 15
 RSpec/MultipleExpectations:
   Max: 4
+
+# Offense count: 1
+# Unit specs are named test_<class>_spec.rb by convention.
+RSpec/SpecFilePathFormat:
+  Exclude:
+    - 'units/**/*'
 
 # Offense count: 3
 # Configuration parameters: AllowedConstants.
